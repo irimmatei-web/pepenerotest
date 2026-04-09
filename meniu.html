@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pepenero | Meniu complet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Montserrat', sans-serif; background: #fff9f2; color: #2c2418; }
+    h1, h2, h3, .logo { font-family: 'Playfair Display', serif; }
+    
+    header { position: sticky; top: 0; z-index: 1000; background: rgba(255, 251, 245, 0.97); backdrop-filter: blur(12px); box-shadow: 0 2px 20px rgba(0,0,0,0.05); border-bottom: 1px solid #f0e2d4; }
+    .nav-container { max-width: 1400px; margin: 0 auto; padding: 16px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+    .logo h2 { font-size: 1.9rem; font-weight: 800; background: linear-gradient(135deg, #c25b1e, #a04010); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .nav-links { display: flex; gap: 28px; list-style: none; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; font-weight: 500; color: #3a2c1f; transition: 0.2s; }
+    .nav-links a:hover { color: #c25b1e; }
+    .btn-nav { background: #c25b1e; color: white !important; padding: 8px 22px; border-radius: 40px; font-weight: 600; }
+    
+    .container { max-width: 1300px; margin: 0 auto; padding: 0 40px; }
+    section { padding: 60px 0; }
+    .section-title { font-size: 2.2rem; text-align: center; margin-bottom: 40px; position: relative; font-weight: 700; }
+    .section-title:after { content: ''; display: block; width: 70px; height: 3px; background: #c25b1e; margin: 12px auto; }
+    
+    .category { margin-bottom: 60px; }
+    .category h2 { font-size: 1.8rem; margin-bottom: 25px; color: #c25b1e; border-left: 4px solid #c25b1e; padding-left: 20px; }
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 30px; }
+    .menu-card { background: white; border-radius: 28px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.05); transition: 0.3s; cursor: pointer; }
+    .menu-card:hover { transform: translateY(-6px); box-shadow: 0 20px 35px rgba(0,0,0,0.1); }
+    .menu-img { width: 100%; height: 200px; object-fit: cover; }
+    .menu-info { padding: 20px; }
+    .menu-info h3 { font-size: 1.4rem; margin-bottom: 8px; }
+    .menu-info p { color: #6b5a4a; font-size: 0.85rem; margin-bottom: 12px; line-height: 1.4; }
+    .price-gram { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding-top: 10px; border-top: 1px dashed #eedbcb; }
+    .price { font-size: 1.4rem; font-weight: 800; color: #c25b1e; }
+    .gram { color: #8b765c; font-size: 0.8rem; }
+    
+    .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: #25D366; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: white; box-shadow: 0 6px 18px rgba(0,0,0,0.2); z-index: 999; transition: 0.2s; text-decoration: none; }
+    .whatsapp-float:hover { transform: scale(1.08); }
+    
+    footer { background: #1e1812; color: #e1cfbc; padding: 40px 0; text-align: center; margin-top: 40px; }
+    @media (max-width: 768px) { .container { padding: 0 20px; } .nav-container { flex-direction: column; gap: 15px; } .menu-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a href="https://wa.me/40755888370" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<header>
+  <div class="nav-container">
+    <div class="logo"><h2>🍕 Pepenero</h2></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="meniu.html">Meniu</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="contact.html" class="btn-nav">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="section-title">🍕 Meniul nostru</div>
+    
+    <!-- Categoria Pizza -->
+    <div class="category">
+      <h2>🍕 Pizza Napoletană</h2>
+      <div class="menu-grid">
+        <div class="menu-card" onclick="location.href='produs.html?id=margherita'">
+          <img class="menu-img" src="https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Margherita">
+          <div class="menu-info"><h3>Margherita</h3><p>Sos de roșii San Marzano, mozzarella di bufala DOP, busuioc proaspăt</p><div class="price-gram"><span class="price">30 lei</span><span class="gram">330g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=diavola'">
+          <img class="menu-img" src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Diavola">
+          <div class="menu-info"><h3>Diavola</h3><p>Salam picant italian, mozzarella, ardei iute, sos de roșii</p><div class="price-gram"><span class="price">36 lei</span><span class="gram">350g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=quattro'">
+          <img class="menu-img" src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Quattro Formaggi">
+          <div class="menu-info"><h3>Quattro Formaggi</h3><p>Gorgonzola DOP, parmezan Reggiano, mozzarella, provolone</p><div class="price-gram"><span class="price">39 lei</span><span class="gram">360g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=prosciutto'">
+          <img class="menu-img" src="https://images.pexels.com/photos/1653877/pexels-photo-1653877.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Prosciutto e Funghi">
+          <div class="menu-info"><h3>Prosciutto e Funghi</h3><p>Prosciutto cotto italian, ciuperci proaspete, mozzarella, sos alb cu trufă</p><div class="price-gram"><span class="price">38 lei</span><span class="gram">340g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=capricciosa'">
+          <img class="menu-img" src="https://images.pexels.com/photos/905847/pexels-photo-905847.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Capricciosa">
+          <div class="menu-info"><h3>Capricciosa</h3><p>Șuncă, ciuperci, anghinare, măsline kalamata, mozzarella</p><div class="price-gram"><span class="price">41 lei</span><span class="gram">370g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=vegetariana'">
+          <img class="menu-img" src="https://images.pexels.com/photos/3020919/pexels-photo-3020919.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Vegetariana">
+          <div class="menu-info"><h3>Vegetariana</h3><p>Dovlecel, vinete coapte, ardei gras, roșii cherry, rucola</p><div class="price-gram"><span class="price">34 lei</span><span class="gram">350g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=fruiti'">
+          <img class="menu-img" src="https://images.pexels.com/photos/5946646/pexels-photo-5946646.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Frutti di Mare">
+          <div class="menu-info"><h3>Frutti di Mare</h3><p>Calamari, creveți, midii, sos de roșii, usturoi, pătrunjel</p><div class="price-gram"><span class="price">49 lei</span><span class="gram">380g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=carbonara'">
+          <img class="menu-img" src="https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Carbonara">
+          <div class="menu-info"><h3>Carbonara Pizza</h3><p>Sos carbonara, guanciale, mozzarella, ou ochi, pecorino romano</p><div class="price-gram"><span class="price">42 lei</span><span class="gram">360g</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categoria Paste -->
+    <div class="category">
+      <h2>🍝 Paste & Risotto</h2>
+      <div class="menu-grid">
+        <div class="menu-card" onclick="location.href='produs.html?id=carbonara_pasta'">
+          <img class="menu-img" src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pasta Carbonara">
+          <div class="menu-info"><h3>Spaghetti Carbonara</h3><p>Guanciale, ou, pecorino romano, piper negru</p><div class="price-gram"><span class="price">42 lei</span><span class="gram">300g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=bolognese'">
+          <img class="menu-img" src="https://images.pexels.com/photos/905847/pexels-photo-905847.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Bolognese">
+          <div class="menu-info"><h3>Tagliatelle al Ragù</h3><p>Sos de vită gătit 12 ore, parmezan, busuioc</p><div class="price-gram"><span class="price">44 lei</span><span class="gram">320g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=risotto'">
+          <img class="menu-img" src="https://images.pexels.com/photos/3020919/pexels-photo-3020919.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Risotto">
+          <div class="menu-info"><h3>Risotto ai Funghi</h3><p>Ciuperci porcini, trufă neagră, parmezan, vin alb</p><div class="price-gram"><span class="price">48 lei</span><span class="gram">350g</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categoria Deserturi -->
+    <div class="category">
+      <h2>🍰 Dolci & Băuturi</h2>
+      <div class="menu-grid">
+        <div class="menu-card" onclick="location.href='produs.html?id=tiramisu'">
+          <img class="menu-img" src="https://images.pexels.com/photos/5946646/pexels-photo-5946646.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Tiramisu">
+          <div class="menu-info"><h3>Tiramisu</h3><p>Mascarpone, cafea espresso, pudră de cacao, savoiardi</p><div class="price-gram"><span class="price">24 lei</span><span class="gram">150g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=panna_cotta'">
+          <img class="menu-img" src="https://images.pexels.com/photos/1653877/pexels-photo-1653877.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Panna Cotta">
+          <div class="menu-info"><h3>Panna Cotta</h3><p>Sos de fructe de pădure, caramel sărat, fulgi de migdale</p><div class="price-gram"><span class="price">22 lei</span><span class="gram">140g</span></div></div>
+        </div>
+        <div class="menu-card" onclick="location.href='produs.html?id=spritz'">
+          <img class="menu-img" src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Aperol Spritz">
+          <div class="menu-info"><h3>Aperol Spritz</h3><p>Aperol, Prosecco, apă minerală, portocală, gheață</p><div class="price-gram"><span class="price">28 lei</span><span class="gram">250ml</span></div></div>
+        </div>
+      </div>
+    </div>
+    
+    <p style="text-align:center; margin-top:30px; font-style:italic; color:#8b765c;">🍴 Toate pizza sunt preparate în cuptor pe vatră, cu aluat crescut 48h.</p>
+  </div>
+</main>
+
+<footer><div class="container"><p>© 2025 Pepenero - Pizzerie Napoletană Autentică</p></div></footer>
+</body>
+</html>
